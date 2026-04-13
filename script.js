@@ -1,0 +1,2 @@
+function encode() { document.getElementById('result').textContent = encodeURIComponent(document.getElementById('input').value); }
+function decode() { document.getElementById('result').textContent = decodeURIComponent(document.getElementById('input').value); }
